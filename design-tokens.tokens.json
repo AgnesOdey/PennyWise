@@ -1,0 +1,5713 @@
+{
+  "font": {
+    "display": {
+      "display large": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 60,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.6,
+          "lineHeight": 64,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:ba2aa543e7f7ff84f9df22c7380fd01b39b924f1,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "display medium": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 48,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": 0,
+          "lineHeight": 52,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:18bf2ba5a3a60c48c3177d7210fe324794f464c7,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "display small": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 36,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": 0,
+          "lineHeight": 44,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:1b0ecab29aab88e5708379984c3b9fdbb2f52497,",
+            "exportKey": "font"
+          }
+        }
+      }
+    },
+    "headline": {
+      "headline large": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 32,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.48,
+          "lineHeight": 40,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:98b25ae1a98c45787b8c2ba0f175aba849cfcd38,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "headline medium": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 28,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.336,
+          "lineHeight": 36,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:0f8ac2618c76fedc8e14b45b5110039b9a673170,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "headline small": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 24,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.24,
+          "lineHeight": 32,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:df8250ceda99f86385d6b9ca919a7c1650d60a4c,",
+            "exportKey": "font"
+          }
+        }
+      }
+    },
+    "title": {
+      "titlelarge": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 22,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.187,
+          "lineHeight": 28,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:d2a4cb88e41c5952860f76caec823a4a67329337,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "title medium": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 16,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 600,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.08,
+          "lineHeight": 24,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:d6dda5db94163401b0bf8cea49c6b9f0bdb76d13,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "title small": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 14,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.07,
+          "lineHeight": 20,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:44744add397caadecb8fb8c319f22d7a0ddc9462,",
+            "exportKey": "font"
+          }
+        }
+      }
+    },
+    "body": {
+      "body large": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 16,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.152,
+          "lineHeight": 24,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:4be3500fb4f3a79437cea383818bc2e51752a73a,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "body medium": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 14,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.133,
+          "lineHeight": 20,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:1d8ffb49157a1a5e20f9c82064d8f53bf26e1e2b,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "body small": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 12,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.096,
+          "lineHeight": 16,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:71c05b1bf6bdcc18e7d86a70f2ce1ada4b8af3ef,",
+            "exportKey": "font"
+          }
+        }
+      }
+    },
+    "label": {
+      "label large": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 14,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.119,
+          "lineHeight": 20,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:099c35287c66f80413e2487a298ac59c8ef7b4aa,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "label medium": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 12,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.06,
+          "lineHeight": 16,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:01b97963fd072983fbb07b4d19c044986eac3738,",
+            "exportKey": "font"
+          }
+        }
+      },
+      "label small": {
+        "type": "custom-fontStyle",
+        "value": {
+          "fontSize": 11,
+          "textDecoration": "none",
+          "fontFamily": "Inter",
+          "fontWeight": 500,
+          "fontStyle": "normal",
+          "fontStretch": "normal",
+          "letterSpacing": -0.055,
+          "lineHeight": 16,
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0,
+          "textCase": "none"
+        },
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "styleId": "S:5c92275823d061dd38c082cc795f9753459fbb0d,",
+            "exportKey": "font"
+          }
+        }
+      }
+    }
+  },
+  "primitive color collection": {
+    "key color group": {
+      "primary key color": {
+        "type": "color",
+        "value": "#047de1ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:225:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary key color": {
+        "type": "color",
+        "value": "#5a7fa5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tetiary key color": {
+        "type": "color",
+        "value": "#33324fff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral key color": {
+        "type": "color",
+        "value": "#2c2727ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant key color": {
+        "type": "color",
+        "value": "#776e6eff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent key color": {
+        "type": "color",
+        "value": "#d005a4ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error key  color": {
+        "type": "color",
+        "value": "#fd2128ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success key color": {
+        "type": "color",
+        "value": "#18e51cff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning key color": {
+        "type": "color",
+        "value": "#e6dc23ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:247:9",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "color pallete": {
+      "primary": {
+        "primary0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:10",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary10": {
+          "type": "color",
+          "value": "#011c32ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:11",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary20": {
+          "type": "color",
+          "value": "#023864ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:12",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary30": {
+          "type": "color",
+          "value": "#035496ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:13",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary40": {
+          "type": "color",
+          "value": "#0470c8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:14",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary50": {
+          "type": "color",
+          "value": "#048cfbff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:15",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary60": {
+          "type": "color",
+          "value": "#37a3fbff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:16",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary70": {
+          "type": "color",
+          "value": "#69bafcff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:17",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary80": {
+          "type": "color",
+          "value": "#9bd1fdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:18",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary90": {
+          "type": "color",
+          "value": "#cde8feff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:19",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary95": {
+          "type": "color",
+          "value": "#e6f3ffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:20",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary98": {
+          "type": "color",
+          "value": "#f5faffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:21",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary99": {
+          "type": "color",
+          "value": "#fafdffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:22",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "primitive color collection",
+              "scopes": [],
+              "variableId": "VariableID:247:23",
+              "exportKey": "variables"
+            }
+          }
+        }
+      }
+    },
+    "secondary": {
+      "secondary0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary15": {
+        "type": "color",
+        "value": "#1b2631ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary20": {
+        "type": "color",
+        "value": "#243342ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary30": {
+        "type": "color",
+        "value": "#035496ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary40": {
+        "type": "color",
+        "value": "#486684ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary50": {
+        "type": "color",
+        "value": "#5a7fa5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary60": {
+        "type": "color",
+        "value": "#7b99b7ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary70": {
+        "type": "color",
+        "value": "#9cb2c9ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:9",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary80": {
+        "type": "color",
+        "value": "#bdccdbff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:10",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary90": {
+        "type": "color",
+        "value": "#dee5edff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:11",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary95": {
+        "type": "color",
+        "value": "#eff2f6ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary98": {
+        "type": "color",
+        "value": "#f8fafbff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:13",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary57": {
+        "type": "color",
+        "value": "#7191b1ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:14",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:257:15",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "tertiary": {
+      "tertiary14": {
+        "type": "color",
+        "value": "#242424ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:17",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary80": {
+        "type": "color",
+        "value": "#c1c1d7ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:22",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary90": {
+        "type": "color",
+        "value": "#e0e0ebff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:23",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary95": {
+        "type": "color",
+        "value": "#efeff5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:24",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary98": {
+        "type": "color",
+        "value": "#f9f9fbff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:25",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary99": {
+        "type": "color",
+        "value": "#fcfcfdff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:26",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary24": {
+        "type": "color",
+        "value": "#302f4bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:27",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary30": {
+        "type": "color",
+        "value": "#3c3b5eff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:28",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary40": {
+        "type": "color",
+        "value": "#504f7dff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:29",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary50": {
+        "type": "color",
+        "value": "#64639cff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:30",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary60": {
+        "type": "color",
+        "value": "#8382b0ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:31",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary70": {
+        "type": "color",
+        "value": "#a2a1c4ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:32",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:259:33",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "neutral": {
+      "neutral0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral15": {
+        "type": "color",
+        "value": "#292424ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral20": {
+        "type": "color",
+        "value": "#363030ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral30": {
+        "type": "color",
+        "value": "#524747ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral40": {
+        "type": "color",
+        "value": "#6d5f5fff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral50": {
+        "type": "color",
+        "value": "#887777ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral60": {
+        "type": "color",
+        "value": "#a09292ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral70": {
+        "type": "color",
+        "value": "#b8adadff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:9",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral80": {
+        "type": "color",
+        "value": "#cfc9c9ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:10",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral90": {
+        "type": "color",
+        "value": "#e7e4e4ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:11",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral95": {
+        "type": "color",
+        "value": "#f3f1f1ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral98": {
+        "type": "color",
+        "value": "#fafafaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:13",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral99": {
+        "type": "color",
+        "value": "#fdfcfcff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:14",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:15",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "neutral variant": {
+      "neutral variant0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:16",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant15": {
+        "type": "color",
+        "value": "#282525ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:18",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant20": {
+        "type": "color",
+        "value": "#353131ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:19",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant30": {
+        "type": "color",
+        "value": "#4f4a4aff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:20",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant40": {
+        "type": "color",
+        "value": "#6a6262ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:21",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant50": {
+        "type": "color",
+        "value": "#847b7bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:22",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant60": {
+        "type": "color",
+        "value": "#9d9595ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:23",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant70": {
+        "type": "color",
+        "value": "#b5b0b0ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:24",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant80": {
+        "type": "color",
+        "value": "#cecacaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:25",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant90": {
+        "type": "color",
+        "value": "#e6e5e5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:26",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant95": {
+        "type": "color",
+        "value": "#f3f2f2ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:27",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant98": {
+        "type": "color",
+        "value": "#fafafaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:28",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant99": {
+        "type": "color",
+        "value": "#fdfcfcff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:29",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:30",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "accent": {
+      "accent0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:31",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent10": {
+        "type": "color",
+        "value": "#320127ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:35",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 20": {
+        "type": "color",
+        "value": "#64024fff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:36",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 30": {
+        "type": "color",
+        "value": "#960376ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:37",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 40": {
+        "type": "color",
+        "value": "#c7059dff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:38",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 50": {
+        "type": "color",
+        "value": "#f906c5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:39",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 60": {
+        "type": "color",
+        "value": "#fa38d0ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:40",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 70": {
+        "type": "color",
+        "value": "#fc69dcff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:41",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 80": {
+        "type": "color",
+        "value": "#fd9be8ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:42",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 90": {
+        "type": "color",
+        "value": "#fecdf3ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:43",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 95": {
+        "type": "color",
+        "value": "#fee6f9ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:44",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 98": {
+        "type": "color",
+        "value": "#fff5fdff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:45",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 99": {
+        "type": "color",
+        "value": "#fffafeff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:46",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent 100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:262:47",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "error": {
+      "error0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 15": {
+        "type": "color",
+        "value": "#4c0103ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 20": {
+        "type": "color",
+        "value": "#650104ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 30": {
+        "type": "color",
+        "value": "#980106ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 40": {
+        "type": "color",
+        "value": "#ca0208ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 50": {
+        "type": "color",
+        "value": "#fd020aff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 60": {
+        "type": "color",
+        "value": "#fd353bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 70": {
+        "type": "color",
+        "value": "#fe676cff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:9",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 80": {
+        "type": "color",
+        "value": "#fe9a9dff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:10",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 90": {
+        "type": "color",
+        "value": "#ffccceff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:11",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 95": {
+        "type": "color",
+        "value": "#ffe6e6ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 98": {
+        "type": "color",
+        "value": "#fff5f5ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:13",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 99": {
+        "type": "color",
+        "value": "#fffafaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:14",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error 100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:263:15",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "success": {
+      "success0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 15": {
+        "type": "color",
+        "value": "#074508ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 20": {
+        "type": "color",
+        "value": "#0a5c0bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 30": {
+        "type": "color",
+        "value": "#0f8a11ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 40": {
+        "type": "color",
+        "value": "#14b816ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 50": {
+        "type": "color",
+        "value": "#18e51cff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 60": {
+        "type": "color",
+        "value": "#47eb49ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 70": {
+        "type": "color",
+        "value": "#75f077ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:9",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 80": {
+        "type": "color",
+        "value": "#a3f5a4ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:10",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 90": {
+        "type": "color",
+        "value": "#d1fad2ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:11",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 95": {
+        "type": "color",
+        "value": "#e8fde8ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 98": {
+        "type": "color",
+        "value": "#f6fef6ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:13",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 99": {
+        "type": "color",
+        "value": "#fafffaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:14",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success 100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:15",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "warning": {
+      "warning0": {
+        "type": "color",
+        "value": "#000000ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:17",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 15": {
+        "type": "color",
+        "value": "#454208ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:18",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 20": {
+        "type": "color",
+        "value": "#5c580aff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:19",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 30": {
+        "type": "color",
+        "value": "#8a830fff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:20",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 40": {
+        "type": "color",
+        "value": "#b7af15ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:21",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 50": {
+        "type": "color",
+        "value": "#e5db1aff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:22",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 60": {
+        "type": "color",
+        "value": "#eae248ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:23",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 70": {
+        "type": "color",
+        "value": "#f0e975ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:24",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 80": {
+        "type": "color",
+        "value": "#f5f1a3ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:25",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 90": {
+        "type": "color",
+        "value": "#faf8d1ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:26",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 95": {
+        "type": "color",
+        "value": "#fcfbe8ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:27",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 98": {
+        "type": "color",
+        "value": "#fefef6ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:28",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 99": {
+        "type": "color",
+        "value": "#fefefaff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:29",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning 100": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "primitive color collection",
+            "scopes": [],
+            "variableId": "VariableID:265:30",
+            "exportKey": "variables"
+          }
+        }
+      }
+    }
+  },
+  "color roles": {
+    "primary role": {
+      "primary color role": {
+        "description": "",
+        "type": "color",
+        "value": "{primitive color collection.key color group.primary key color}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:247:31",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on primary color role": {
+        "description": "",
+        "type": "color",
+        "value": "{primitive color collection.color pallete.primary.primary100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:247:32",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "primary contanier": {
+        "description": "",
+        "type": "color",
+        "value": "{primitive color collection.color pallete.primary.primary90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:247:33",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on primary contanier": {
+        "description": "",
+        "type": "color",
+        "value": "{primitive color collection.color pallete.primary.primary30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:247:34",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "secondary role": {
+      "secondary cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.secondary.secondary 40}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:20",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on secondary cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.secondary.sec0ndary 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:21",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.secondary.secondary 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:22",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary cr 4": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.secondary.secondary 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:23",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "tertiary role": {
+      "tertiary cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.tertiary.tertiary 40}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:24",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on tertiary cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.tertiary.tertiary 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:25",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.tertiary.tertiary 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:26",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on tertiary con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.tertiary.tertiary 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:27",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "neutral role": {
+      "neutral cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral.neutral 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:28",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on neutral cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral.neutral 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:29",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral.neutral 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:30",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on neutral con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral.neutral 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:597:31",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "neutral variant role": {
+      "neutral variant cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 40}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:600:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on neutral variant cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on neutral variant con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:5",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "accent role": {
+      "accent cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on accent cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent con cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on accent con cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:9",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "error role": {
+      "errorr cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:10",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on error cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:11",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error con cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:12",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on error con cr": {
+        "type": "color",
+        "value": "#ffffffff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:13",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "success role": {
+      "success cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.success.success 40}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:14",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on success cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.success.success 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:15",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.success.success 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:16",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on success con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.success.successs 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:17",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "warning role": {
+      "warning cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.warning.warning 40}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:18",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on warning cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.warning.warning 100}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:19",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.warning.warning 90}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:20",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "on warning con cr": {
+        "description": "",
+        "type": "color",
+        "value": "{health color collection [primitive].color palletes.warning.warning 30}",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Color roles",
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "variableId": "VariableID:602:21",
+            "exportKey": "variables"
+          }
+        }
+      }
+    }
+  },
+  "health color collection [primitive]": {
+    "health key color": {
+      "primary": {
+        "type": "color",
+        "value": "#2f80edff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:333:183",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "secondary": {
+        "type": "color",
+        "value": "#27aeaeff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:2",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "tertiary": {
+        "type": "color",
+        "value": "#1e293bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:3",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutarl": {
+        "type": "color",
+        "value": "#6b7280ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:4",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "neutral variant": {
+        "type": "color",
+        "value": "#c3c6ccff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:5",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "accent": {
+        "type": "color",
+        "value": "#6fcf97ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:6",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "error": {
+        "type": "color",
+        "value": "#ef4444ff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:7",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "success": {
+        "type": "color",
+        "value": "#22c55eff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:8",
+            "exportKey": "variables"
+          }
+        }
+      },
+      "warning": {
+        "type": "color",
+        "value": "#f59e0bff",
+        "blendMode": "normal",
+        "extensions": {
+          "org.lukasoppermann.figmaDesignTokens": {
+            "collection": "Health color collection [primitive]",
+            "scopes": [],
+            "variableId": "VariableID:335:9",
+            "exportKey": "variables"
+          }
+        }
+      }
+    },
+    "color palletes": {
+      "primary": {
+        "primary 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:115",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 20": {
+          "type": "color",
+          "value": "#082d5eff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:116",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 30": {
+          "type": "color",
+          "value": "#0c438dff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:117",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 40": {
+          "type": "color",
+          "value": "#1059bcff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:118",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 50": {
+          "type": "color",
+          "value": "#1470ebff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:119",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 60": {
+          "type": "color",
+          "value": "#438cefff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:120",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 70": {
+          "type": "color",
+          "value": "#72a9f3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:360:121",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 80": {
+          "type": "color",
+          "value": "#a1c6f7ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:29",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 90": {
+          "type": "color",
+          "value": "#d0e2fbff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:30",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 95": {
+          "type": "color",
+          "value": "#e8f1fdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:31",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 98": {
+          "type": "color",
+          "value": "#f6f9feff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:32",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 99": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:33",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:34",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary 10": {
+          "type": "color",
+          "value": "#04162fff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:374:35",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "secondary": {
+        "secondary0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:29",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 10": {
+          "type": "color",
+          "value": "#092a2aff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:30",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 20": {
+          "type": "color",
+          "value": "#135353ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:31",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 30": {
+          "type": "color",
+          "value": "#1c7d7dff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:32",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 40": {
+          "type": "color",
+          "value": "#24a8a8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:33",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 50": {
+          "type": "color",
+          "value": "#2fd0d0ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:34",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 60": {
+          "type": "color",
+          "value": "#58dadaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:35",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 70": {
+          "type": "color",
+          "value": "#82e3e3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:36",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 80": {
+          "type": "color",
+          "value": "#acececff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:37",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 90": {
+          "type": "color",
+          "value": "#d5f6f6ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:38",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 95": {
+          "type": "color",
+          "value": "#eafafaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:39",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 98": {
+          "type": "color",
+          "value": "#f7fdfdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:40",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary 99": {
+          "type": "color",
+          "value": "#fbfefeff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:41",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "sec0ndary 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:378:42",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "tertiary": {
+        "tertiary 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:29",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 10": {
+          "type": "color",
+          "value": "#111722ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:30",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 20": {
+          "type": "color",
+          "value": "#222f44ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:31",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 30": {
+          "type": "color",
+          "value": "#344665ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:32",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 40": {
+          "type": "color",
+          "value": "#455e87ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:33",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiay 50": {
+          "type": "color",
+          "value": "#5675a9ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:34",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 60": {
+          "type": "color",
+          "value": "#7891baff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:35",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 70": {
+          "type": "color",
+          "value": "#9aaccbff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:36",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 80": {
+          "type": "color",
+          "value": "#bbc8ddff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:37",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 90": {
+          "type": "color",
+          "value": "#dde3eeff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:38",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiart 95": {
+          "type": "color",
+          "value": "#eef1f6ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:39",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 98": {
+          "type": "color",
+          "value": "#f8f9fcff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:40",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 99": {
+          "type": "color",
+          "value": "#fcfcfdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:41",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:42",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "neutral 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:43",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 10": {
+          "type": "color",
+          "value": "#17191cff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:44",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 20": {
+          "type": "color",
+          "value": "#2e3138ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:45",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 30": {
+          "type": "color",
+          "value": "#464a53ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:46",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 40": {
+          "type": "color",
+          "value": "#5d636fff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:47",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 50": {
+          "type": "color",
+          "value": "#747c8bff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:48",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 60": {
+          "type": "color",
+          "value": "#9096a2ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:49",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 70": {
+          "type": "color",
+          "value": "#acb0b9ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:50",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 80": {
+          "type": "color",
+          "value": "#c7cad1ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:51",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 90": {
+          "type": "color",
+          "value": "#e3e5e8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:52",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 95": {
+          "type": "color",
+          "value": "#f1f2f3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:53",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 98": {
+          "type": "color",
+          "value": "#f9fafaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:54",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 99": {
+          "type": "color",
+          "value": "#fcfcfdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:55",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:56",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "neutral variant": {
+        "neutral variant 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:57",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 10": {
+          "type": "color",
+          "value": "#17191cff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:58",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 20": {
+          "type": "color",
+          "value": "#2f3237ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:61",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 30": {
+          "type": "color",
+          "value": "#464a53ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:62",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 40": {
+          "type": "color",
+          "value": "#5e636eff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:63",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 50": {
+          "type": "color",
+          "value": "#757c8aff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:64",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant  60": {
+          "type": "color",
+          "value": "#9196a1ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:65",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 70": {
+          "type": "color",
+          "value": "#acb0b9ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:379:66",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 80": {
+          "type": "color",
+          "value": "#c8cbd0ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:29",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 90": {
+          "type": "color",
+          "value": "#e3e5e8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:30",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 95": {
+          "type": "color",
+          "value": "#f1f2f3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:31",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 98": {
+          "type": "color",
+          "value": "#f9fafaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:32",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 99": {
+          "type": "color",
+          "value": "#fcfcfdff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:33",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:34",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "accent": {
+        "accent 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:35",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 10": {
+          "type": "color",
+          "value": "#0d2617ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:36",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 20": {
+          "type": "color",
+          "value": "#194c2fff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:37",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 30": {
+          "type": "color",
+          "value": "#267346ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:38",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 40": {
+          "type": "color",
+          "value": "#33995dff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:39",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 50": {
+          "type": "color",
+          "value": "#40bf75ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:40",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 60": {
+          "type": "color",
+          "value": "#66cc90ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:41",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 70": {
+          "type": "color",
+          "value": "#8cd9acff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:42",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 80": {
+          "type": "color",
+          "value": "#b2e5c8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:43",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 90": {
+          "type": "color",
+          "value": "#d9f2e3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:44",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 95": {
+          "type": "color",
+          "value": "#ecf9f1ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:45",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 98": {
+          "type": "color",
+          "value": "#f7fcf9ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:46",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 99": {
+          "type": "color",
+          "value": "#fbfefcff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:47",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:48",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "error": {
+        "error 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:49",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "errror 10": {
+          "type": "color",
+          "value": "#2f0404ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:50",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 20": {
+          "type": "color",
+          "value": "#5e0808ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:51",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 30": {
+          "type": "color",
+          "value": "#8d0c0cff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:52",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 40": {
+          "type": "color",
+          "value": "#bc1010ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:53",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 50": {
+          "type": "color",
+          "value": "#eb1414ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:54",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 60": {
+          "type": "color",
+          "value": "#ef4444ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:55",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 70": {
+          "type": "color",
+          "value": "#f37272ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:56",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 80": {
+          "type": "color",
+          "value": "#f7a1a1ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:57",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 90": {
+          "type": "color",
+          "value": "#fbd0d0ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:58",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 95": {
+          "type": "color",
+          "value": "#fde8e8ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:59",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 98": {
+          "type": "color",
+          "value": "#fef6f6ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:60",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 99": {
+          "type": "color",
+          "value": "#fffafaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:61",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:62",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "success": {
+        "success 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:63",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 10": {
+          "type": "color",
+          "value": "#082b15ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:64",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 20": {
+          "type": "color",
+          "value": "#0f572aff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:65",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "successs 30": {
+          "type": "color",
+          "value": "#17823eff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:66",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 40": {
+          "type": "color",
+          "value": "#1eae53ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:67",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 50": {
+          "type": "color",
+          "value": "#26d968ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:68",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 60": {
+          "type": "color",
+          "value": "#51e186ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:69",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 70": {
+          "type": "color",
+          "value": "#7de8a4ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:70",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 80": {
+          "type": "color",
+          "value": "#a8f0c3ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:71",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 90": {
+          "type": "color",
+          "value": "#d4f7e1ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:72",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 95": {
+          "type": "color",
+          "value": "#e9fbf0ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:73",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 98": {
+          "type": "color",
+          "value": "#f6fdf9ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:74",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 99": {
+          "type": "color",
+          "value": "#fbfefcff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:75",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "success 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:76",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "warning": {
+        "warning 0": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:77",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 10": {
+          "type": "color",
+          "value": "#312002ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:78",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 20": {
+          "type": "color",
+          "value": "#623f04ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:79",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 30": {
+          "type": "color",
+          "value": "#935f06ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:80",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 40": {
+          "type": "color",
+          "value": "#c47e08ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:81",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 50": {
+          "type": "color",
+          "value": "#f59e0bff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:82",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 60": {
+          "type": "color",
+          "value": "#f7b13bff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:83",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 70": {
+          "type": "color",
+          "value": "#f9c56cff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:84",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 80": {
+          "type": "color",
+          "value": "#fbd89dff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:85",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 90": {
+          "type": "color",
+          "value": "#fdecceff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:86",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 95": {
+          "type": "color",
+          "value": "#fef5e7ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:87",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 98": {
+          "type": "color",
+          "value": "#fffbf5ff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:88",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 99": {
+          "type": "color",
+          "value": "#fffdfaff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:89",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning 100": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health color collection [primitive]",
+              "scopes": [],
+              "variableId": "VariableID:380:90",
+              "exportKey": "variables"
+            }
+          }
+        }
+      }
+    }
+  },
+  "health color roles": {
+    "health color role": {
+      "primary roles": {
+        "primary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].health key color.primary}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:29",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on primary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.primary.primary 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:30",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "primary container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.primary.primary 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:31",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on primary container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.primary.primary 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:32",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "secondary roles": {
+        "secondary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.secondary.secondary 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:34",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on secondary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.secondary.sec0ndary 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:35",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "secondary container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.secondary.secondary 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:36",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on secondary container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.secondary.secondary 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:381:37",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "tertiary color role": {
+        "tertiary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.tertiary.tertiary 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:384:32",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on tertiary": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.tertiary.tertiary 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:384:33",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "tertiary contanier": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.tertiary.tertiary 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:384:34",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on secondary container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.tertiary.tertiary 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:384:35",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "neutral color role": {
+        "neutral": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral.neutral 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:385:37",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on neutral": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral.neutral 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:385:38",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral.neutral 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:385:39",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on neutral contanier": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral.neutral 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:385:40",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "neutral variant color role": {
+        "neutral variant": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:2",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on neutral variant": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:3",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "neutral variant container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:4",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on neutralvariant container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.neutral variant.neutral variant 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:5",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "accent color role": {
+        "accent": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.accent.accent 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:6",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on accent": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.accent.accent 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:7",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "accent container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.accent.accent 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:8",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on accent container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.accent.accent 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:9",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "error color role": {
+        "error": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.error.error 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:11",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on error": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.error.error 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:12",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "error container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.error.error 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:13",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on error container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.error.error 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:14",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "success color role": {
+        "success": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.success.success 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:15",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on success": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.success.success 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:16",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "sucess container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.success.successs 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:17",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on success container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.success.success 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:18",
+              "exportKey": "variables"
+            }
+          }
+        }
+      },
+      "warning color role": {
+        "warning": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.warning.warning 40}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:19",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on warning": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.warning.warning 100}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:20",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "warning container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.warning.warning 90}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:21",
+              "exportKey": "variables"
+            }
+          }
+        },
+        "on warning container": {
+          "description": "",
+          "type": "color",
+          "value": "{health color collection [primitive].color palletes.warning.warning 30}",
+          "extensions": {
+            "org.lukasoppermann.figmaDesignTokens": {
+              "collection": "Health Color Roles",
+              "scopes": [
+                "ALL_SCOPES"
+              ],
+              "variableId": "VariableID:386:22",
+              "exportKey": "variables"
+            }
+          }
+        }
+      }
+    }
+  },
+  "typography": {
+    "display": {
+      "display large": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 60
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.6
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 64
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "display medium": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 48
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 52
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "display small": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 36
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 44
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      }
+    },
+    "headline": {
+      "headline large": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 32
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 600
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.48
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 40
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "headline medium": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 28
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 600
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.336
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 36
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "headline small": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 24
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.24
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 32
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      }
+    },
+    "title": {
+      "titlelarge": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 22
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 600
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.187
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 28
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "title medium": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 16
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 600
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.08
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 24
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "title small": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 14
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.07
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 20
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      }
+    },
+    "body": {
+      "body large": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 16
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.152
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 24
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "body medium": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 14
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.133
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 20
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "body small": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 12
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.096
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 16
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      }
+    },
+    "label": {
+      "label large": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 14
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.119
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 20
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "label medium": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 12
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.06
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 16
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      },
+      "label small": {
+        "fontSize": {
+          "type": "dimension",
+          "value": 11
+        },
+        "textDecoration": {
+          "type": "string",
+          "value": "none"
+        },
+        "fontFamily": {
+          "type": "string",
+          "value": "Inter"
+        },
+        "fontWeight": {
+          "type": "number",
+          "value": 500
+        },
+        "fontStyle": {
+          "type": "string",
+          "value": "normal"
+        },
+        "fontStretch": {
+          "type": "string",
+          "value": "normal"
+        },
+        "letterSpacing": {
+          "type": "dimension",
+          "value": -0.055
+        },
+        "lineHeight": {
+          "type": "dimension",
+          "value": 16
+        },
+        "paragraphIndent": {
+          "type": "dimension",
+          "value": 0
+        },
+        "paragraphSpacing": {
+          "type": "dimension",
+          "value": 0
+        },
+        "textCase": {
+          "type": "string",
+          "value": "none"
+        }
+      }
+    }
+  }
+}
